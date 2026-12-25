@@ -18,3 +18,10 @@ File access: read() with a chosen buffer size, or mmap().
     ./kgrep <naive|kmp|bm> <buffer_size|mmap> <pattern> <file>
     ./kgrep kmp 4096 dunya data/big.txt
     ./kgrep bm mmap dunya data/big.txt
+
+## Rust version
+
+KMP with read(), for comparison with the C code.
+
+    rustc -C opt-level=2 rust/kgrep.rs -o kgrep_rs
+    ./kgrep_rs 4096 dunya data/big.txt
