@@ -1,0 +1,137 @@
+length | ./kgrep naive 4096 bu data/big.txt | 29.7
+length | ./kgrep naive 4096 dunya data/big.txt | 29.9
+length | ./kgrep naive 4096 'bu benim ilk projem' data/big.txt | 34.3
+input | ./kgrep naive 4096 'dunya, bu ' data/big.txt | 31.6
+input | ./kgrep naive 4096 qzXkPmWvRt data/random.txt | 36.0
+input | ./kgrep naive 4096 ACGTACGTAC data/dna.txt | 135.6
+input | ./kgrep naive 4096 AAAAAAAAAB data/aaa.txt | 121.4
+input | ./kgrep naive 4096 conditions data/natural.txt | 41.0
+mmap | ./kgrep naive mmap dunya data/big.txt | 26.3
+length | ./kgrep kmp 4096 bu data/big.txt | 30.4
+length | ./kgrep kmp 4096 dunya data/big.txt | 29.8
+length | ./kgrep kmp 4096 'bu benim ilk projem' data/big.txt | 30.4
+input | ./kgrep kmp 4096 'dunya, bu ' data/big.txt | 30.6
+input | ./kgrep kmp 4096 qzXkPmWvRt data/random.txt | 34.1
+input | ./kgrep kmp 4096 ACGTACGTAC data/dna.txt | 145.4
+input | ./kgrep kmp 4096 AAAAAAAAAB data/aaa.txt | 64.9
+input | ./kgrep kmp 4096 conditions data/natural.txt | 38.9
+mmap | ./kgrep kmp mmap dunya data/big.txt | 26.1
+length | ./kgrep bm 4096 bu data/big.txt | 92.9
+length | ./kgrep bm 4096 dunya data/big.txt | 40.3
+length | ./kgrep bm 4096 'bu benim ilk projem' data/big.txt | 20.2
+input | ./kgrep bm 4096 'dunya, bu ' data/big.txt | 25.7
+input | ./kgrep bm 4096 qzXkPmWvRt data/random.txt | 23.7
+input | ./kgrep bm 4096 ACGTACGTAC data/dna.txt | 133.1
+input | ./kgrep bm 4096 AAAAAAAAAB data/aaa.txt | 96.5
+input | ./kgrep bm 4096 conditions data/natural.txt | 31.0
+mmap | ./kgrep bm mmap dunya data/big.txt | 36.3
+buffer | ./kgrep kmp 16 dunya data/big.txt | 745.8
+buffer | ./kgrep kmp 64 dunya data/big.txt | 208.7
+buffer | ./kgrep kmp 256 dunya data/big.txt | 74.3
+buffer | ./kgrep kmp 1024 dunya data/big.txt | 39.4
+buffer | ./kgrep kmp 4096 dunya data/big.txt | 30.0
+buffer | ./kgrep kmp 16384 dunya data/big.txt | 28.7
+buffer | ./kgrep kmp 65536 dunya data/big.txt | 28.4
+buffer | ./kgrep kmp 262144 dunya data/big.txt | 28.3
+buffer | ./kgrep kmp 1048576 dunya data/big.txt | 28.2
+buffer | ./kgrep kmp mmap dunya data/big.txt | 26.2
+length | ./kgrep_clang naive 4096 bu data/big.txt | 41.8
+length | ./kgrep_clang naive 4096 dunya data/big.txt | 41.1
+length | ./kgrep_clang naive 4096 'bu benim ilk projem' data/big.txt | 46.9
+input | ./kgrep_clang naive 4096 'dunya, bu ' data/big.txt | 44.1
+input | ./kgrep_clang naive 4096 qzXkPmWvRt data/random.txt | 43.1
+input | ./kgrep_clang naive 4096 ACGTACGTAC data/dna.txt | 148.8
+input | ./kgrep_clang naive 4096 AAAAAAAAAB data/aaa.txt | 123.5
+input | ./kgrep_clang naive 4096 conditions data/natural.txt | 49.2
+mmap | ./kgrep_clang naive mmap dunya data/big.txt | 37.3
+length | ./kgrep_clang kmp 4096 bu data/big.txt | 56.3
+length | ./kgrep_clang kmp 4096 dunya data/big.txt | 64.0
+length | ./kgrep_clang kmp 4096 'bu benim ilk projem' data/big.txt | 69.0
+input | ./kgrep_clang kmp 4096 'dunya, bu ' data/big.txt | 61.7
+input | ./kgrep_clang kmp 4096 qzXkPmWvRt data/random.txt | 47.8
+input | ./kgrep_clang kmp 4096 ACGTACGTAC data/dna.txt | 212.7
+input | ./kgrep_clang kmp 4096 AAAAAAAAAB data/aaa.txt | 68.6
+input | ./kgrep_clang kmp 4096 conditions data/natural.txt | 116.5
+mmap | ./kgrep_clang kmp mmap dunya data/big.txt | 60.4
+length | ./kgrep_clang bm 4096 bu data/big.txt | 78.5
+length | ./kgrep_clang bm 4096 dunya data/big.txt | 35.6
+length | ./kgrep_clang bm 4096 'bu benim ilk projem' data/big.txt | 24.5
+input | ./kgrep_clang bm 4096 'dunya, bu ' data/big.txt | 24.2
+input | ./kgrep_clang bm 4096 qzXkPmWvRt data/random.txt | 20.7
+input | ./kgrep_clang bm 4096 ACGTACGTAC data/dna.txt | 132.4
+input | ./kgrep_clang bm 4096 AAAAAAAAAB data/aaa.txt | 85.6
+input | ./kgrep_clang bm 4096 conditions data/natural.txt | 27.4
+mmap | ./kgrep_clang bm mmap dunya data/big.txt | 34.2
+buffer | ./kgrep_clang kmp 16 dunya data/big.txt | 824.6
+buffer | ./kgrep_clang kmp 64 dunya data/big.txt | 277.7
+buffer | ./kgrep_clang kmp 256 dunya data/big.txt | 114.8
+buffer | ./kgrep_clang kmp 1024 dunya data/big.txt | 75.1
+buffer | ./kgrep_clang kmp 4096 dunya data/big.txt | 64.7
+buffer | ./kgrep_clang kmp 16384 dunya data/big.txt | 62.9
+buffer | ./kgrep_clang kmp 65536 dunya data/big.txt | 63.1
+buffer | ./kgrep_clang kmp 262144 dunya data/big.txt | 61.9
+buffer | ./kgrep_clang kmp 1048576 dunya data/big.txt | 62.1
+buffer | ./kgrep_clang kmp mmap dunya data/big.txt | 59.8
+length | ./kgrep_rs naive 4096 bu data/big.txt | 30.9
+length | ./kgrep_rs naive 4096 dunya data/big.txt | 31.8
+length | ./kgrep_rs naive 4096 'bu benim ilk projem' data/big.txt | 38.1
+input | ./kgrep_rs naive 4096 'dunya, bu ' data/big.txt | 33.9
+input | ./kgrep_rs naive 4096 qzXkPmWvRt data/random.txt | 34.6
+input | ./kgrep_rs naive 4096 ACGTACGTAC data/dna.txt | 143.4
+input | ./kgrep_rs naive 4096 AAAAAAAAAB data/aaa.txt | 158.1
+input | ./kgrep_rs naive 4096 conditions data/natural.txt | 39.7
+mmap | ./kgrep_rs naive mmap dunya data/big.txt | 27.5
+length | ./kgrep_rs kmp 4096 bu data/big.txt | 55.6
+length | ./kgrep_rs kmp 4096 dunya data/big.txt | 67.1
+length | ./kgrep_rs kmp 4096 'bu benim ilk projem' data/big.txt | 67.3
+input | ./kgrep_rs kmp 4096 'dunya, bu ' data/big.txt | 66.0
+input | ./kgrep_rs kmp 4096 qzXkPmWvRt data/random.txt | 47.5
+input | ./kgrep_rs kmp 4096 ACGTACGTAC data/dna.txt | 217.7
+input | ./kgrep_rs kmp 4096 AAAAAAAAAB data/aaa.txt | 110.0
+input | ./kgrep_rs kmp 4096 conditions data/natural.txt | 115.2
+mmap | ./kgrep_rs kmp mmap dunya data/big.txt | 63.4
+length | ./kgrep_rs bm 4096 bu data/big.txt | 92.1
+length | ./kgrep_rs bm 4096 dunya data/big.txt | 42.9
+length | ./kgrep_rs bm 4096 'bu benim ilk projem' data/big.txt | 22.3
+input | ./kgrep_rs bm 4096 'dunya, bu ' data/big.txt | 27.3
+input | ./kgrep_rs bm 4096 qzXkPmWvRt data/random.txt | 23.2
+input | ./kgrep_rs bm 4096 ACGTACGTAC data/dna.txt | 129.4
+input | ./kgrep_rs bm 4096 AAAAAAAAAB data/aaa.txt | 92.9
+input | ./kgrep_rs bm 4096 conditions data/natural.txt | 29.0
+mmap | ./kgrep_rs bm mmap dunya data/big.txt | 37.5
+buffer | ./kgrep_rs kmp 16 dunya data/big.txt | 844.6
+buffer | ./kgrep_rs kmp 64 dunya data/big.txt | 281.6
+buffer | ./kgrep_rs kmp 256 dunya data/big.txt | 116.5
+buffer | ./kgrep_rs kmp 1024 dunya data/big.txt | 77.5
+buffer | ./kgrep_rs kmp 4096 dunya data/big.txt | 67.6
+buffer | ./kgrep_rs kmp 16384 dunya data/big.txt | 64.9
+buffer | ./kgrep_rs kmp 65536 dunya data/big.txt | 66.1
+buffer | ./kgrep_rs kmp 262144 dunya data/big.txt | 65.1
+buffer | ./kgrep_rs kmp 1048576 dunya data/big.txt | 66.6
+buffer | ./kgrep_rs kmp mmap dunya data/big.txt | 62.2
+grep | ./kgrep auto mmap dunya data/big.txt | 27.1
+grep | grep -F -c dunya data/big.txt | 29.8
+grep | ./kgrep auto mmap 'bu benim ilk projem' data/big.txt | 17.0
+grep | grep -F -c 'bu benim ilk projem' data/big.txt | 22.5
+grep | ./kgrep auto mmap conditions data/natural.txt | 26.7
+grep | grep -F -c conditions data/natural.txt | 28.8
+cold | ./kgrep kmp 4096 dunya data/big.txt | 36.9
+warm | ./kgrep kmp 4096 dunya data/big.txt | 31.2
+cold | ./kgrep_rs kmp 4096 dunya data/big.txt | 72.1
+warm | ./kgrep_rs kmp 4096 dunya data/big.txt | 67.7
+cold | grep -F -c dunya data/big.txt | 32.9
+warm | grep -F -c dunya data/big.txt | 29.7
+faults | ./kgrep kmp 4096 | 55
+faults | ./kgrep kmp mmap | 159
+faults | ./kgrep_rs kmp 4096 | 67
+faults | ./kgrep_rs kmp mmap | 171
+reads | 16 | 3750000
+reads | 64 | 937500
+reads | 256 | 234375
+reads | 1024 | 58594
+reads | 4096 | 14649
+reads | 16384 | 3663
+reads | 65536 | 916
+reads | 262144 | 229
+reads | 1048576 | 58
+reads | mmap | 0

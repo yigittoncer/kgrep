@@ -25,3 +25,5 @@ KMP with read(), for comparison with the C code.
 
     rustc -C opt-level=2 rust/kgrep.rs -o kgrep_rs
     ./kgrep_rs 4096 dunya data/big.txt
+
+All measurements: sudo sh scripts/bench_all.sh (output: results/summary.txt)

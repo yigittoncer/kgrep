@@ -1,0 +1,22 @@
+Ubuntu clang version 21.1.8 (6ubuntu1)
+rustc 1.93.1 (01f6ddf75 2026-02-11) (built from a source tarball)
+16 | dunya data/big.txt | 55
+16 | bu data/big.txt | 55
+16 | conditions data/natural.txt | 55
+16 | ACGTACGTAC data/dna.txt | 55
+4096 | dunya data/big.txt | 55
+4096 | bu data/big.txt | 55
+4096 | conditions data/natural.txt | 55
+4096 | ACGTACGTAC data/dna.txt | 55
+65536 | dunya data/big.txt | 70
+65536 | bu data/big.txt | 70
+65536 | conditions data/natural.txt | 70
+65536 | ACGTACGTAC data/dna.txt | 69
+1048576 | dunya data/big.txt | 310
+1048576 | bu data/big.txt | 264
+1048576 | conditions data/natural.txt | 310
+1048576 | ACGTACGTAC data/dna.txt | 311
+mmap | dunya data/big.txt | 159
+mmap | bu data/big.txt | 159
+mmap | conditions data/natural.txt | 98
+mmap | ACGTACGTAC data/dna.txt | 98
