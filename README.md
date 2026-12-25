@@ -15,7 +15,7 @@ File access: read() with a chosen buffer size, or mmap().
 
 ## Usage
 
-    ./kgrep <naive|kmp|bm> <buffer_size|mmap> <pattern> <file>
+    ./kgrep <naive|kmp|bm|auto> <buffer_size|mmap> <pattern> <file>
     ./kgrep kmp 4096 dunya data/big.txt
     ./kgrep bm mmap dunya data/big.txt
 

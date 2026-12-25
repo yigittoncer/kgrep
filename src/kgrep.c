@@ -147,7 +147,7 @@ long search_mmap(int fd) {
 
 int main(int argc, char *argv[]) {
     if (argc != 5) {
-        printf("Usage: %s <naive|kmp|bm> <buffer_size|mmap> <pattern> <file>\n", argv[0]);
+        printf("Usage: %s <naive|kmp|bm|auto> <buffer_size|mmap> <pattern> <file>\n", argv[0]);
         return 1;
     }
 
@@ -155,6 +155,8 @@ int main(int argc, char *argv[]) {
         algo = NAIVE;
     } else if (strcmp(argv[1], "kmp") == 0) {
         algo = KMP;
+    } else if (strcmp(argv[1], "auto") == 0) {
+        algo = strlen(argv[3]) >= 10 ? BM : KMP;
     } else if (strcmp(argv[1], "bm") == 0) {
         algo = BM;
     } else {
