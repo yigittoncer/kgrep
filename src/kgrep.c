@@ -116,6 +116,11 @@ long search_read(int fd, int bufsize) {
         memmove(buf, buf + len - keep, keep);
     }
 
+    if (n < 0) {
+        perror("read");
+        exit(1);
+    }
+
     free(buf);
     return matches;
 }
