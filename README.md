@@ -21,9 +21,22 @@ File access: read() with a chosen buffer size, or mmap().
 
 ## Rust version
 
-KMP with read(), for comparison with the C code.
+Same three algorithms with read() and mmap() (no auto mode).
 
-    rustc -C opt-level=2 rust/kgrep.rs -o kgrep_rs
-    ./kgrep_rs 4096 dunya data/big.txt
+    rustc -O rust/kgrep.rs -o kgrep_rs
+    ./kgrep_rs kmp 4096 dunya data/big.txt
+    ./kgrep_rs bm mmap dunya data/big.txt
 
-All measurements: sudo sh scripts/bench_all.sh (output: results/summary.txt)
+## Tests
+
+    sh scripts/test.sh
+
+## Measurements
+
+Needs both programs above and a clang build of the C code.
+
+    clang -O2 src/kgrep.c -o kgrep_clang
+    sudo sh scripts/bench_all.sh
+
+The numbers in the report are in results/summary.txt and results/extra.txt.
+The CSV files are from earlier runs.
